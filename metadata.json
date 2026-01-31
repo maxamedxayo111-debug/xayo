@@ -1,0 +1,7 @@
+{
+  "name": "ID System",
+  "description": "A comprehensive ID card lifecycle management and analytics dashboard with real-time tracking, production monitoring, and automated card requests.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
